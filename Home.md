@@ -1,3 +1,4 @@
 # IventBQ Wiki
 
-[Coding guidelines](CodingGuidelines)
+* [Coding guidelines](CodingGuidelines)
+* [Directory structure](DirectoryStructure)
